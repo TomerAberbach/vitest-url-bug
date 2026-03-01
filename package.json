@@ -1,0 +1,10 @@
+{
+  "type": "module",
+  "scripts": {
+    "test": "vitest"
+  },
+  "dependencies": {
+    "jsdom": "^28.1.0",
+    "vitest": "4.0.7"
+  }
+}
